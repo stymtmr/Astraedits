@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Play, CheckCircle, ArrowRight, Video, Instagram, Youtube } from "lucide-react";
 
-// --- Internal Components (Replacing the missing files) ---
+/* --- Internal Components --- */
 
 const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => (
   <motion.div
@@ -26,7 +26,7 @@ const Navbar = () => (
         <Link href="#work" className="text-sm text-gray-400 hover:text-white transition-colors">Work</Link>
         <Link href="#services" className="text-sm text-gray-400 hover:text-white transition-colors">Services</Link>
         <Link 
-          href="https://calendly.com/satytmr008/30min" 
+          href="https://calendly.com" 
           target="_blank"
           className="bg-white text-black px-4 py-2 text-sm font-semibold rounded-full hover:bg-gray-200 transition-all"
         >
@@ -37,7 +37,7 @@ const Navbar = () => (
   </nav>
 );
 
-// --- Main Page ---
+/* --- Main Page --- */
 
 export default function Home() {
   return (
@@ -65,7 +65,7 @@ export default function Home() {
           <FadeIn delay={0.4}>
             <div className="flex flex-col md:flex-row items-center justify-center gap-4">
               <Link 
-                href="https://calendly.com/satytmr008/30min" 
+                href="https://calendly.com" 
                 target="_blank"
                 className="w-full md:w-auto px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-gray-200 transition-all flex items-center justify-center gap-2"
               >
@@ -128,7 +128,7 @@ export default function Home() {
           </FadeIn>
 
           <div className="grid md:grid-cols-2 gap-8">
-            {/* VIDEO 1 PLACEHOLDER - Replace src with your Embed Link */}
+            {/* VIDEO 1 PLACEHOLDER */}
             <FadeIn>
               <div className="aspect-video rounded-xl overflow-hidden bg-zinc-900 border border-white/10 relative group">
                 <iframe 
@@ -140,7 +140,6 @@ export default function Home() {
                 ></iframe>
               </div>
             </FadeIn>
-
             {/* VIDEO 2 PLACEHOLDER */}
             <FadeIn delay={0.1}>
               <div className="aspect-video rounded-xl overflow-hidden bg-zinc-900 border border-white/10 relative group">
@@ -161,7 +160,7 @@ export default function Home() {
       <footer className="py-12 px-6 border-t border-white/10 text-center">
         <h2 className="text-2xl font-bold mb-6">Ready to scale your content?</h2>
         <Link 
-          href="https://calendly.com/satytmr008/30min" 
+          href="https://calendly.com" 
           target="_blank"
           className="inline-block px-8 py-3 bg-white text-black font-bold rounded-full hover:bg-gray-200 transition-all mb-8"
         >
